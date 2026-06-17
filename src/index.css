@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  --color-tertiary: #fcfaf9;
+  --color-surface-variant: #333632;
+  --color-surface-container-high: #282b27;
+  --color-tertiary-fixed: #e4e2e2;
+  --color-primary-fixed: #76ff65;
+  --color-on-error-container: #ffdad6;
+  --color-primary-container: #33ff33;
+  --color-secondary: #ffb4a8;
+  --color-on-surface: #e1e3dd;
+  --color-primary: #eeffe4;
+  --color-on-surface-variant: #baccb1;
+  --color-error: #ffb4ab;
+  --color-primary-fixed-dim: #00e61b;
+  --color-surface-dim: #111411;
+  --color-surface-container-lowest: #0c0f0c;
+  --color-background: #111411;
+  --color-secondary-fixed: #ffdad4;
+  --color-surface-container: #1d201d;
+  --color-inverse-on-surface: #2e312d;
+  --color-surface-bright: #373a36;
+  --color-secondary-container: #ce0301;
+  --color-on-secondary-fixed: #410000;
+  --color-on-primary: #003a02;
+  --color-on-primary-fixed-variant: #005303;
+  --color-on-secondary-fixed-variant: #930000;
+  --color-tertiary-fixed-dim: #c8c6c6;
+  --color-on-tertiary: #303030;
+  --color-surface-container-highest: #333632;
+  --color-on-primary-fixed: #002201;
+  --color-on-secondary-container: #ffdcd7;
+  --color-on-background: #e1e3dd;
+  --color-secondary-fixed-dim: #ffb4a8;
+  --color-surface: #111411;
+  --color-on-secondary: #690000;
+  --color-on-primary-container: #007207;
+  --color-surface-container-low: #191c19;
+  --color-on-tertiary-fixed-variant: #464747;
+  --color-inverse-surface: #e1e3dd;
+  --color-outline-variant: #3c4b36;
+  --color-on-tertiary-container: #616161;
+  --color-on-tertiary-fixed: #1b1c1c;
+  --color-surface-tint: #00e61b;
+  --color-outline: #85967d;
+  --color-on-error: #690005;
+  --color-error-container: #93000a;
+  --color-inverse-primary: #006e06;
+  --color-tertiary-container: #dfdddd;
+  --font-body-lg: 'JetBrains Mono', monospace;
+  --font-headline-lg: 'JetBrains Mono', monospace;
+  --font-body-md: 'JetBrains Mono', monospace;
+  --font-headline-md: 'JetBrains Mono', monospace;
+  --font-label-md: 'JetBrains Mono', monospace;
+  --font-label-sm: 'JetBrains Mono', monospace;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+body {
+  background-color: #111411;
+  color: #76ff65;
+  font-family: 'JetBrains Mono', monospace;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: #76ff65;
+  color: #0c0f0c;
+}
+
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #111411; border-left: 1px solid #3c4b36; }
+::-webkit-scrollbar-thumb { background: #00e61b; }
