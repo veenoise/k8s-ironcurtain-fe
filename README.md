@@ -1,4 +1,4 @@
-# IRON CURTAIN — Frontend
+# Iron Curtain — Frontend
 
 Retro terminal-styled CTF challenge platform. Built with React 19, TypeScript, Tailwind CSS v4, Vite, and SweetAlert2.
 
