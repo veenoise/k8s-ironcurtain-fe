@@ -2,6 +2,13 @@
 
 Retro terminal-styled CTF challenge platform. Built with React 19, TypeScript, Tailwind CSS v4, Vite, and SweetAlert2.
 
+## Screenshots
+
+| | | |
+|---|---|---|
+| ![Login](screenshots/login.png) | ![Challenges](screenshots/decrypts.png) |
+| ![Admin Panel](screenshots/admin.png) | ![Scoreboard](screenshots/scoreboard.png) |
+
 ## Setup
 
 ```bash
