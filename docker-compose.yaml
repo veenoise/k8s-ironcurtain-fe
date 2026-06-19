@@ -1,0 +1,6 @@
+services:
+  ironcurtain-fe:
+    container_name: ironcurtain-fe
+    image: k8s-ironcurtain-fe:latest
+    ports:
+      - "8080:8080"
