@@ -58,7 +58,7 @@ docker build -t k8s-ironcurtain-fe:latest --build-arg VITE_API_BASE_URL=http://l
 ```
 
 > [!IMPORTANT]
-> Change the VITE_API_BASE_URL build-arg if you are building the image for production
+> Change the `VITE_API_BASE_URL` `build-arg` if you are building the image for production
 
 ## Docker compose
 
