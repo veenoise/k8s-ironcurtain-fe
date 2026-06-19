@@ -50,3 +50,18 @@ src/
 ```
 
 Auth uses a server-signed JWT. The `token` is stored in `localStorage`; role and username are decoded from the token on each init via `AuthContext`.
+
+## Docker build
+
+```bash
+docker build -t k8s-ironcurtain-fe:latest --build-arg VITE_API_BASE_URL=http://localhost:8000/api/v1 .
+```
+
+> [!IMPORTANT]
+> Change the VITE_API_BASE_URL build-arg if you are building the image for production
+
+## Docker compose
+
+```bash
+docker compose up -d
+```
