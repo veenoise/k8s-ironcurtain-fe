@@ -1,3 +1,7 @@
+# CI/CD related
+.git
+Jenkinsfile
+
 # Dependencies
 node_modules/
 .pnp
